@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.angular/
+*.db-shm
+*.db-wal
+.DS_Store
+*.log

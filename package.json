@@ -1,0 +1,15 @@
+{
+  "name": "ai-support-issue-tracker-platform",
+  "version": "1.0.0",
+  "description": "AI-Powered Smart Support & Issue Tracking Platform with Atomic Design and Angular Signals",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "build:all": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test:frontend": "npm --prefix frontend test -- --watch=false",
+    "lint:frontend": "npm --prefix frontend run lint"
+  },
+  "keywords": ["angular", "signals", "atomic-design", "eslint", "support-tracker", "ai-copilot"],
+  "author": "Assessment Team",
+  "license": "ISC"
+}
